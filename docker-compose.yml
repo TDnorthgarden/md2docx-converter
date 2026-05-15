@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  md2docx:
+    build: .
+    volumes:
+      - ./docs:/docs
+    # Usage:
+    # docker compose run md2docx /docs/input.md /docs/output.docx
